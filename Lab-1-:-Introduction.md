@@ -16,14 +16,12 @@ Below the high level steps Involve to setup the Gateway node
 * A. Create a logical Gateway
 * B. Download Gateway Node Installer
 * C. Modify gateway-props.json file
-* D. Validate system requirement of Gateway node installer
-* E. Create Gateway Manager and Gateway Runtime users
-* F. Install JDK and Setup JAVA_HOME, PATH environment variable
-* G. Understanding of Log file and location
-* H. Execute APIGateway script with Install action
-* I. Execute APIGateway script with Install configure
-* J. Execute APIGateway script with Install start
-* K. Execute APIGateway script with Install join
-* L. Approve the join request
+* D. Create Gateway Manager and Gateway Runtime users
+* E. Install JDK and Setup JAVA_HOME, PATH environment variable
+* F. Execute APIGateway script with Install action
+* G. Execute APIGateway script with Install configure
+* H. Execute APIGateway script with Install start
+* I. Execute APIGateway script with Install join
+* J. Approve the join request
 
 
