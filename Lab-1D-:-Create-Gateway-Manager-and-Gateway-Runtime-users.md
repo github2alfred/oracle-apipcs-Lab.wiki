@@ -13,5 +13,5 @@ Once user created, assign them appropriate grant as per below snap
 
 ![](https://solutionsanz.files.wordpress.com/2018/03/emconsole2.jpg)
 
-![](https://solutionsanz.files.wordpress.com/2018/03/emconsole2.jpg)
+
 
